@@ -7,5 +7,4 @@ https://www.marvin-tec.ch/vr-ls-hardware-software
 
 
 
-The wiki is in progress, if you think something belongs here or need help with something let me know here:
-https://www.marvin-tec.ch/vr-ls-wiki
+The wiki is in progress, if you think something belongs here or need help with something let me know and write something in Discussions.
