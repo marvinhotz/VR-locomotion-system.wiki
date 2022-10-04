@@ -10,9 +10,13 @@ While programming, I considered possible ways for hardware integration.
 Joystick inputs are also usually not interpreted correctly by games and also have a poor resolution. (Current solution)
 * The movements are currently sent serial from one microcontroller to the next. This means that they can be directly interpreted by the PC, but this does not work with common VR games. I have written an Unreal Engine demo for the proof of concept that can interpret such inputs. (It only managed to run @20Hz, ups, the reason i switched to mouse deltas) The best thing would be to write a special driver intended for the system, something like the OpenGloves driver, which also supports serial inputs.
 
+
 That means for proper function a special VR driver must be written. (I personally don't like to fight with API's)
+
+The code flow can be found in a PDF named like that, there are also the Pinouts.
 
 ## Conclusion (Disclaimer)
 The system is currently difficult to integrate, so the project is only recommended for developers who can code. (for now)
 For developers who like to make VR games in Unreal, the system is well suited and can be easily integrated with the following code. (Add to level Blueprint)
+
 <img width="1073" alt="Input Unreal" src="https://user-images.githubusercontent.com/22561089/193836134-27ba21dd-2ebf-445d-93a5-97d686e93dc6.png">
