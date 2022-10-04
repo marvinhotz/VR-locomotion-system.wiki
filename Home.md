@@ -1,12 +1,16 @@
 Welcome to the VR-locomotion-system wiki!
 
-Hey, glad you found your way here.
+
+# Use this wiki page to find out where something is located
+
+Hey, glad you found your way here. Content list below. 
 
 ## Project Info
 https://www.marvin-tec.ch/vr-locomotion-project
 
 ## 3D-Files
 The 3D-Files can be found here as a Zip. folder. To know which part is what, take a look in the Part-List (On my Homepage)
+
 https://www.marvin-tec.ch/vr-ls-hardware-software
 
 ## Rail System
