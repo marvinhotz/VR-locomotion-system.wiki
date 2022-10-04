@@ -21,6 +21,9 @@ https://github.com/marvinhotz/VR-locomotion-system/wiki/VR-LS-Rail-System-V1.0
 ## Joint System
 https://github.com/marvinhotz/VR-locomotion-system/wiki/VR-LS-Joint-System-V1.0
 
+## Electronics
+https://github.com/marvinhotz/VR-locomotion-system/wiki/VR-LS-Electronics-V1.0
+
 ## Software and Integration
 https://github.com/marvinhotz/VR-locomotion-system/wiki/VR-LS-Software-&-Integration-V1.0
 
