@@ -2,6 +2,8 @@ The Software is currently in early development, yes it is running stable, but:
 * Made for ESP8266 not ESP32 (Not so hard to change)
 * Not cleanly structured
 * Not suitable for a community project (yet)
+* The Code is just dumped on here, so mostly your concern how to get it to work
+* I am currently working / studying over 100% 
 * Written by Marvin
 
 
