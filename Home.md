@@ -2,7 +2,10 @@ Welcome to the VR-locomotion-system wiki!
 
 Hey, glad you found your way here.
 
-## The 3D-files and more Information are on my Homepage.
+## Info
+https://www.marvin-tec.ch/vr-ls-hardware-software
+
+## 3D-Files
 https://www.marvin-tec.ch/vr-ls-hardware-software
 
 ## Rail System
