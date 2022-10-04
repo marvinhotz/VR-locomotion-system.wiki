@@ -2,7 +2,7 @@
 Hey, glad you found your way here, welcome to the VR-locomotion-system wiki!
 
 
-# Use this wiki page to find out where something is located
+# Use this wiki page to locate
 
 ## Disclaimer
 This project is currently in an early development phase. Building a system yourself requires a lot of hardware and software know-how.
