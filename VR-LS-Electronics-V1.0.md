@@ -1,0 +1,1 @@
+At the moment, three ESP8266 NodeMCUs are used to capture and process the movements. These should be replaced by ESP32, which would enable communication with the computer via Bluetooth. The design was based on the simplest and most reliable method of registration possible. (more or less)
