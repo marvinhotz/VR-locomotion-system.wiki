@@ -1,11 +1,13 @@
-Welcome to the VR-locomotion-system wiki!
+
+Hey, glad you found your way here, welcome to the VR-locomotion-system wiki!
 
 
 # Use this wiki page to find out where something is located
 
-Hey, glad you found your way here. Content list below. 
 
 ## Project Info
+General information about the Project, how it started and what the goal is.
+
 https://www.marvin-tec.ch/vr-locomotion-project
 
 ## 3D-Files
