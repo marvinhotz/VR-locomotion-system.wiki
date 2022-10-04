@@ -13,6 +13,6 @@ Joystick inputs are also usually not interpreted correctly by games and also hav
 That means for proper function a special VR driver must be written. (I personally don't like to fight with API's)
 
 ## Conclusion (Disclaimer)
-The system is currently difficult to integrate, so the project is only recommended for developers who can also code. (for now)
+The system is currently difficult to integrate, so the project is only recommended for developers who can code. (for now)
 For developers who like to make VR games in Unreal, the system is well suited and can be easily integrated with the following code. (Add to level Blueprint)
 <img width="1073" alt="Input Unreal" src="https://user-images.githubusercontent.com/22561089/193836134-27ba21dd-2ebf-445d-93a5-97d686e93dc6.png">
