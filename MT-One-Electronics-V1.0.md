@@ -11,3 +11,8 @@ The Sleds are powered by a 18650 cell. The cell is controlled by a USB-C charge 
 The ESP-Node doesn't work (reliable) with just the Li-ion cell, learned that the hard way.. (Voltage is to low)
 Also the charge Board is in a shitty position. Should be in the other sled half. (Everything is secured with hot-glue)
 ![20220217_004323](https://user-images.githubusercontent.com/22561089/209234612-943c366d-5cac-4159-83df-1564b91844e9.jpg)
+
+The front and the two back treads are connected to ground and the copper-foil on the is connected to a pull up resistor. (The back treads are printed out of conductive PLA. Ground is connected via a copper tape and some cables)
+Every touchdown is detected by that pullup. That's how the stepping detection is done. To better track the feet motion, some hall-sensors could be added to the axis. 
+![20220220_150212](https://user-images.githubusercontent.com/22561089/209238056-6392826c-a489-4b5a-b387-0603efc753e8.jpg)
+![20220220_205411](https://user-images.githubusercontent.com/22561089/209238451-abad4f5e-6825-45d7-bca4-4796960c9384.jpg)
