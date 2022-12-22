@@ -17,5 +17,8 @@ Therefore the AS5600 is shifted back and has a bearing on top with a bolt and a 
 ![20220216_191239](https://user-images.githubusercontent.com/22561089/209236613-2889e183-54f2-48dd-a6f7-e628f99ff4a8.jpg)
 ![20220216_165123](https://user-images.githubusercontent.com/22561089/209236704-6fad6e05-a457-49ae-8681-230ac9d2abc1.jpg)
 ![20220216_192911](https://user-images.githubusercontent.com/22561089/209236767-a220807a-b26d-4306-b143-49a5443b9e62.jpg)
+(Printed out of conductive PLA, to make a electrical connection between the foot and the treads)
+![20220214_171755](https://user-images.githubusercontent.com/22561089/209237642-5c97d35d-e7b6-4ea9-972e-a99c9257e3db.jpg)
+
 And there u have it the finished thing!
 
