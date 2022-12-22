@@ -16,3 +16,4 @@ The front and the two back treads are connected to ground and the copper-foil on
 Every touchdown is detected by that pullup. That's how the stepping detection is done. To better track the feet motion, some hall-sensors could be added to the axis. 
 ![20220220_150212](https://user-images.githubusercontent.com/22561089/209238056-6392826c-a489-4b5a-b387-0603efc753e8.jpg)
 ![20220220_205411](https://user-images.githubusercontent.com/22561089/209238451-abad4f5e-6825-45d7-bca4-4796960c9384.jpg)
+![20220220_205415](https://user-images.githubusercontent.com/22561089/209238532-080512cd-3740-48ac-bfa6-c997296fe166.jpg)
